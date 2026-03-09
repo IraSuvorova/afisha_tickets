@@ -1,0 +1,22 @@
+# Виртуальное окружение
+env/
+venv/
+.env
+*.env
+*.pyenv
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Файлы для кеширования
+__pycache__/
+*.py[cod]
+
+# Среда разработки
+.idea/
+.vscode/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
